@@ -5,69 +5,65 @@ class Home extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return ListView(
-      padding: const EdgeInsets.symmetric(vertical: 20, horizontal: 20),
-      children: [
-        Column(
-          children: [
-            Image.asset(
-              "assets/images/1.png",
-              width: 200,
-              height: 200,
+    return Center(
+      child: Column(
+        mainAxisAlignment: MainAxisAlignment.center,
+        children: [
+          // TextButton – สีชมพูพาสเทล
+          TextButton(
+            style: TextButton.styleFrom(
+              foregroundColor: const Color.fromARGB(255, 232, 128, 255), // pink pastel
             ),
-            const SizedBox(height: 8),
-            const Text(
-              'หม้อไฟญี่ปุ่น',
-              style: TextStyle(
-                fontSize: 18,
-                fontWeight: FontWeight.bold,
-                color: Color(0xFF4DD0E1), // ฟ้าชัดขึ้น
-              ),
-              textAlign: TextAlign.center,
+            onPressed: () {},
+            child: const Text(
+              "Click",
+              style: TextStyle(fontSize: 25, fontWeight: FontWeight.bold),
             ),
-          ],
-        ),
-        const SizedBox(height: 15),
-        Column(
-          children: [
-            Image.asset(
-              "assets/images/4.png",
-              width: 200,
-              height: 200,
+          ),
+
+          const SizedBox(height: 10),
+
+          // FilledButton – สีเขียวพาสเทล
+          FilledButton(
+            style: FilledButton.styleFrom(
+              backgroundColor: const Color(0xFFA5D6A7), // green pastel
             ),
-            const SizedBox(height: 8),
-            const Text(
-              'สเต็กเนื้อกับไข่ดาว',
-              style: TextStyle(
-                fontSize: 18,
-                fontWeight: FontWeight.bold,
-                color: Color(0xFF81C784), // เขียวอ่อนเข้ม
-              ),
-              textAlign: TextAlign.center,
+            onPressed: () {},
+            child: const Text(
+              "Click",
+              style: TextStyle(fontSize: 25, fontWeight: FontWeight.bold),
             ),
-          ],
-        ),
-        const SizedBox(height: 15),
-        Column(
-          children: [
-            Image.asset(
-              "assets/images/7.png",
-              width: 200,
-              height: 200,
+          ),
+
+          const SizedBox(height: 10),
+
+          // OutlinedButton – สีเหลืองพาสเทล
+          OutlinedButton(
+            style: OutlinedButton.styleFrom(
+              backgroundColor: const Color(0xFFFFF59D), // yellow pastel
             ),
-            const SizedBox(height: 8),
-            const Text(
-              'ราเมงญี่ปุ่น',
-              style: TextStyle(
-                fontSize: 18,
-                fontWeight: FontWeight.bold,
-                color: Color(0xFFF06292), // ชมพูเข้ม
-              ),
-              textAlign: TextAlign.center,
+            onPressed: () {},
+            child: const Text(
+              "Click",
+              style: TextStyle(fontSize: 25, fontWeight: FontWeight.bold),
             ),
-          ],
-        ),
-      ],
+          ),
+
+          const SizedBox(height: 10),
+
+          // ElevatedButton – สีฟ้าพาสเทล
+          ElevatedButton(
+            style: ElevatedButton.styleFrom(
+              backgroundColor: const Color(0xFF81D4FA), // blue pastel
+            ),
+            onPressed: () {},
+            child: const Text(
+              "Click",
+              style: TextStyle(fontSize: 25, fontWeight: FontWeight.bold),
+            ),
+          ),
+        ],
+      ),
     );
   }
 }

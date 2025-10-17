@@ -1,18 +1,22 @@
 import 'package:flutter/material.dart';
-import 'screen/home.dart';
+import 'package:mobilelab1cet175/screen/item.dart';  // ✅ ใช้แค่ Item
 
 void main() {
-  runApp(
-    MaterialApp(
-      debugShowCheckedModeBanner: false,
-      home: Scaffold(
-        appBar: AppBar(
-          title: const Text("CET App my175"),
-          backgroundColor: Color.fromARGB(255, 228, 159, 238),
-          centerTitle: true,
-        ),
-        body: const Home(),
+  runApp(const MyApp()); 
+}
+
+class MyApp extends StatelessWidget {
+  const MyApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      debugShowCheckedModeBanner: false,  // ซ่อนแถบ debug
+      title: "CET App ID:175",
+      theme: ThemeData(
+        primarySwatch: Colors.blue,  // ธีมหลักโทนฟ้า
       ),
-    ),
-  );
+      home: const Item(),   // ✅ หน้าแรกเป็น Item()
+    );
+  }
 }
